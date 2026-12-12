@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #224870;
+}
+
+/*==========content============== */
+main {
+  padding: 40px;
+}
+
+
+/*==========navigation============== */
+nav {
+  background-color: #122c34;
+  padding: 10px 0;
+  
+  /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+  display: flex;
+  
+  /*  align items along the main axis of a flex container */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
+  justify-content: center;
+  
+  /*define the spacing between rows and columns in layout models */
+  /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+  gap: 10px;
+}
+
+/* default navigation */
+nav a {
+  background-color: #44CFCB;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+nav a:hover {
+  background-color: #2a4494;
+}
+
+nav a.active {
+  background-color: #4ea5d9;
+}
+
+main {
+
+}
+
+p {
+  width: 100%;
+  max-width: 500px; 
+  padding: 20px;
+}
